@@ -110,6 +110,7 @@ notebooks=Jupyter, Google Colab
 
 | Certification               | Status    |
 | --------------------------- | --------- |
+| Cisco CCNA (200-701)        | Completed |
 | CompTIA Security+ (SY0-701) | Completed |
 
 ---
