@@ -9,7 +9,6 @@
 - 🎓 Honours Computer Science graduate @ Western University
 - 🔬 Researched decentralized federated learning and communication topology
 - 🔐 CompTIA Security+, Cisco CCNA
-- 🧪 Currently working toward HTB CPTS
 - 📚 Studying deep learning, cryptography, and federated learning
 - 🖥️ Building networking, Linux, cybersecurity, and homelab projects
 - 🌱 Interested in cybersecurity, distributed systems, networking, AI security, and privacy-preserving machine learning
