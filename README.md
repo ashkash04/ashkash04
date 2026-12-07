@@ -17,4 +17,4 @@
 
 [LinkedIn](https://www.linkedin.com/in/ashwin-kashyap-1b7564401) ·
 [ResearchGate](https://www.researchgate.net/profile/Ashwin-Kashyap-2) ·
-[Hack The Box](https://profile.hackthebox.com/profile/019ea8dc-0e4d-7199-a6d4-19d68dec4e10) ·
+[Hack The Box](https://profile.hackthebox.com/profile/019ea8dc-0e4d-7199-a6d4-19d68dec4e10)
